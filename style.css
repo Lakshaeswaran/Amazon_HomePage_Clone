@@ -109,6 +109,10 @@
     background-color: #febd68;
 }
 
+.search-button:hover{
+    cursor: pointer;
+}
+
 /*country*/
 .country{
     display: flex;
@@ -132,4 +136,12 @@
     font-weight: 550;
 }
 
-/*sign-in*/
+/*sign-in*/ /*&*/ /*Order boxes*/
+.sign-in{
+    height: 50px;
+    width: 151.5px;
+    color: white;
+    padding-top: 12px ;
+}
+
+/*cart*/

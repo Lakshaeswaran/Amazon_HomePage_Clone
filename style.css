@@ -13,6 +13,7 @@
     background-color: black;
     display: flex;
     align-items: center;
+    justify-content: space-evenly;
 }
 
 /*logo*/
@@ -71,7 +72,7 @@
 .search-bar {
     display: flex;
     height: 40px;
-    width: 700px;
+    width: 790px;
 }
 
 .select {
@@ -111,6 +112,7 @@
 
 .search-button:hover{
     cursor: pointer;
+    background-color: #febd68f5;
 }
 
 /*country*/
@@ -138,10 +140,33 @@
 
 /*sign-in*/ /*&*/ /*Order boxes*/
 .sign-in{
-    height: 50px;
-    width: 151.5px;
+    height: 35px;
+    width: 120px;
     color: white;
-    padding-top: 12px ;
+    padding-top: 16px ;
+    margin-left: 12px;
+}
+
+.order{
+    height: 35px;
+    width: 62px;
+    color: white;
+    padding-top: 16px ;
+    margin-left: 12px;
 }
 
 /*cart*/
+.cart{
+    height: 50px;
+    width: 59px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 12px;
+    padding-top: 7px;
+}
+
+.cart i{
+    color: white;
+    font-size: 30px;
+}

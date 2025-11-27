@@ -6,7 +6,7 @@
 .border:hover {
     border: 1px solid white;
 }
-
+/*******************************************************/
 /*nav-bar*/
 .nav-bar {
     height: 60px;
@@ -170,3 +170,31 @@
     color: white;
     font-size: 30px;
 }
+
+/*********************************************/
+/*panel*/
+.panel{
+    height: 30px;
+    background-color: #232f3e;
+    display: flex;
+    color: white;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.panel div{
+    height: 27px;
+    font-size: 14px;
+}
+
+.panel > div:hover{
+    cursor: pointer;
+    border: 1px solid white;
+}
+
+.menu{
+    display: flex;
+}
+
+/*********************************************/
+/*hero-section*/

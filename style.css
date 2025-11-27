@@ -108,3 +108,28 @@
     justify-content: center;
     background-color: #febd68;
 }
+
+/*country*/
+.country{
+    display: flex;
+    height: 50px;
+    width: 55.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 7px;
+}
+
+#flag img{
+    height: 16.2px;
+    width: 21.6px;
+    padding-top: 5px;
+    margin-right: 5px;
+}
+
+#lang{
+    color: white;
+    font-weight: 550;
+}
+
+/*sign-in*/

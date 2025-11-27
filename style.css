@@ -69,7 +69,9 @@
 
 /*select*/
 .search-bar {
-    
+    display: flex;
+    height: 40px;
+    width: 700px;
 }
 
 .select {
@@ -78,6 +80,8 @@
     background-color: #f3f3f3;
     border-bottom-left-radius: 4px;
     border-top-left-radius: 4px;
+    display: flex;
+    align-items: center;
 }
 
 #all {
@@ -90,3 +94,17 @@
 }
 
 /*search*/
+.search{
+    width: 100%;
+}
+
+/*search-button*/
+.search-button{
+    width: 45px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #febd68;
+}

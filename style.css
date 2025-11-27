@@ -305,5 +305,26 @@ ul a{
 
 /*foot-panel4*/
 .foot-panel4{
-    
+    height: 76px;
+    background-color:#041111;
+    color: white;
+    padding-top: 25px;
 }
+
+.pages{
+    font-size: 12px;
+    text-align: center;
+}
+
+.copyright{
+    font-size: 12px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.pages a{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+/*************************************************/

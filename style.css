@@ -25,7 +25,6 @@
 
 .logo {
     height: 50px;
-    background-color: #041111;
     width: 120px;
     background-image: url("assets/amazon_logo.png");
     background-size: cover;
@@ -275,3 +274,36 @@ footer{
 }
 
 /*foot-panel2*/
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ul{
+    margin: 20px;
+}
+
+ul a{
+    display: block;
+    font-size: 13.6px;
+    margin: 10px;
+    color: #dddddd;
+}
+
+/*foot-panel3*/
+.foot-panel3{
+    background-color:  #222f3d;
+    color: white;
+    border-top: 0.5px solid white;
+    display: flex;
+    justify-content: center;
+    height: 68px;
+}
+
+/*foot-panel4*/
+.foot-panel4{
+    
+}

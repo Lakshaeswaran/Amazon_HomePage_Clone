@@ -1,6 +1,6 @@
 <h1>Amazon Home Page</h1>
 
-<h2>This is an a Amazon clone project for the home page of <a href="https://www.amazon.in/" title="This link directs to amazon.in official website">amazon.in</a> website, using just HTML & CSS.</h2>
+<h2>This is an Amazon clone project for the home page of <a href="https://www.amazon.in/" title="This link directs to amazon.in official website">amazon.in</a> website, using just HTML & CSS.</h2>
 
 This project is a clean & accurate copy of exact Amazon website's home page. The fun fact is, you can absolutely create this project from scratch within a day (sounds cool right !!!). 
 
